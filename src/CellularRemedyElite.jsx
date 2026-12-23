@@ -34,7 +34,6 @@ import {
   vslSrc,
   vslPoster,
   moreProofVideos,
-  confirmationBanner,
   pillars,
   coreInclusions,
   pricingTiers,
@@ -85,23 +84,10 @@ function TrackedSection({ id, className = '', children }) {
   )
 }
 
-export default function KidneyRestorationMastery() {
+export default function CellularRemedyElite() {
   return (
     <div className="min-h-screen bg-cloud text-ink">
       <StickyHeader />
-
-      {/* ============ CONFIRMATION BANNER ============ */}
-      <div className="bg-mint px-5 py-3 text-center sm:px-10">
-        <p className="mx-auto flex max-w-3xl items-center justify-center gap-2 text-xs sm:text-sm font-semibold text-teal-dark">
-          <CheckCircle2 className="h-4 w-4 flex-shrink-0" />
-          <span>
-            <span className="font-extrabold uppercase tracking-wide">
-              {confirmationBanner.eyebrow}:
-            </span>{' '}
-            {confirmationBanner.message}
-          </span>
-        </p>
-      </div>
 
       {/* ============ SECTION 1: HERO ============ */}
       <TrackedSection
@@ -141,7 +127,7 @@ export default function KidneyRestorationMastery() {
 
           <div className="mt-10 flex flex-col items-center gap-3">
             <p className="text-sm text-gray-300">
-              Serious commitment levels for serious patients. Financing available.
+              Pay in full or spread it out. Message us directly on WhatsApp.
             </p>
             <a
               href="#solution"
@@ -159,7 +145,7 @@ export default function KidneyRestorationMastery() {
           <SectionHeading
             eyebrow="Proof, Not Promises"
             title="Verified Lab Results"
-            subtitle="The same labs your own nephrologist would run. Reviewed with each patient's care team, not cherry-picked."
+            subtitle="The same labs your own doctor would run. Reviewed with each patient's care team, not cherry-picked."
           />
         </Reveal>
 
@@ -200,18 +186,18 @@ export default function KidneyRestorationMastery() {
           {[
             {
               icon: Building2,
-              title: 'Dialysis Isn’t Medicine. It’s Management.',
-              body: 'Your nephrologist manages decline. They don’t reverse it. If you were interested in management, you wouldn’t be here. You’re interested in results: reversing kidney decline before dialysis, or exiting it entirely if you’re already there.',
+              title: 'Management Isn’t Healing. It’s Just Management.',
+              body: 'Your doctor manages decline. They don’t reverse it. If you were interested in management, you wouldn’t be here. You’re interested in results: reversing decline before it gets worse, or recovering from it entirely if you’re already there.',
             },
             {
               icon: Hourglass,
               title: 'Your Window Is Real. Your Timeline Is Urgent.',
-              body: 'Stage 3: 6–12 months before prevention options close. Stage 4–5: every month on dialysis is productivity, freedom, and health you can’t get back. The window to act is now. Most people wait until it’s too late.',
+              body: 'Early stage: every month you wait narrows your options. Advanced stage: every month of continued decline is productivity, freedom, and health you can’t get back. The window to act is now. Most people wait until it’s too late.',
             },
             {
               icon: Award,
               title: 'You Demand Premium In Everything',
-              body: 'In business, you invest in premium. In health, you deserve better. Most kidney programs are generic, one-size-fits-all, teach-it-yourself systems. This is built for people who won’t accept anything less than premium.',
+              body: 'Most health programs are generic, one-size-fits-all, teach-it-yourself systems. This is built for people who won’t accept anything less than premium.',
             },
           ].map(({ icon: Icon, title, body }, index) => (
             <Reveal key={title} delay={index * 100}>
@@ -232,8 +218,8 @@ export default function KidneyRestorationMastery() {
         <Reveal>
           <SectionHeading
             eyebrow="The Solution"
-            title="What Elite Kidney Restoration Actually Looks Like"
-            subtitle="Same personalized system for Stage 3 prevention as for dialysis exit. Medical partnership. Real accountability. Real results."
+            title="What Elite Cellular Restoration Actually Looks Like"
+            subtitle="Same personalized system for early prevention as for full recovery. Medical partnership. Real accountability. Real results."
           />
         </Reveal>
 
@@ -285,17 +271,17 @@ export default function KidneyRestorationMastery() {
         </Reveal>
       </TrackedSection>
 
-      {/* ============ SECTION 4B: THREE COMMITMENT LEVELS ============ */}
+      {/* ============ SECTION 4B: PAYMENT OPTIONS ============ */}
       <TrackedSection id="pricing" className="bg-white px-5 py-16 sm:px-10 sm:py-24">
         <Reveal>
           <SectionHeading
             eyebrow="Investment"
-            title="Choose Your Commitment Level"
-            subtitle="Same core program. Different intensity of access and oversight."
+            title="Two Ways To Get Started"
+            subtitle="Same 3-month program. Choose the payment option that works for you."
           />
         </Reveal>
 
-        <div className="mx-auto mt-14 grid max-w-6xl gap-8 sm:grid-cols-3">
+        <div className="mx-auto mt-14 grid max-w-4xl gap-8 sm:grid-cols-2">
           {pricingTiers.map((tier, index) => (
             <Reveal key={tier.tier} delay={index * 100}>
               <PricingCard {...tier} />
@@ -305,8 +291,7 @@ export default function KidneyRestorationMastery() {
 
         <Reveal>
           <p className="mx-auto mt-12 max-w-2xl text-center text-sm text-gray-500">
-            Financing available on all tiers through Affirm and WHOP. Choose based on
-            commitment level, not budget.
+            Message us on WhatsApp if you want to walk through either option together.
           </p>
         </Reveal>
       </TrackedSection>
@@ -322,15 +307,15 @@ export default function KidneyRestorationMastery() {
               </h2>
             </div>
             <p className="mt-5 text-base sm:text-lg leading-relaxed text-gray-700">
-              If you commit to the protocol for 6 months and your eGFR doesn&rsquo;t improve
-              measurably, we refund 50%. We put our money where our mouth is. This is how
-              confident we are. Most programs won&rsquo;t guarantee results. We do. This is
-              what separates premium programs from the rest.
+              If you commit to the protocol for the full 3 months and your key biomarkers
+              don&rsquo;t improve measurably, we refund 50%. We put our money where our mouth
+              is. This is how confident we are. Most programs won&rsquo;t guarantee results.
+              We do. This is what separates premium programs from the rest.
             </p>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               {[
-                'This system is designed specifically for kidney regeneration, not generic wellness.',
+                'This system is designed specifically for cellular restoration and regeneration, not generic wellness.',
                 'You’ll have real accountability, monthly or biweekly, not self-directed guessing.',
                 'Your protocol adjusts based on your labs every 60 days, not templates or guesses.',
               ].map((text) => (
@@ -367,8 +352,8 @@ export default function KidneyRestorationMastery() {
       <TrackedSection id="fit" className="px-5 py-16 sm:px-10 sm:py-20">
         <Reveal>
           <SectionHeading
-            title="This Program Is For Serious, High-Income Patients"
-            subtitle="Premium pricing for premium results. For people who demand excellence."
+            title="This Program Is For Serious Patients Ready To Commit"
+            subtitle="Premium results for people who demand excellence, whatever your budget."
           />
         </Reveal>
 
@@ -410,7 +395,7 @@ export default function KidneyRestorationMastery() {
         <Reveal>
           <SectionHeading
             eyebrow="The Math"
-            title="The Real Cost Comparison For High-Income Patients"
+            title="The Real Cost Of Waiting"
             subtitle="What this investment actually means to your life and business."
           />
         </Reveal>
@@ -426,7 +411,7 @@ export default function KidneyRestorationMastery() {
                 <div className="flex justify-between gap-3">
                   <dt className="text-gray-500">Cost</dt>
                   <dd className="text-right font-semibold text-gray-700">
-                    $0 now → $100k–150k/yr dialysis
+                    $0 now → thousands in specialists and ongoing management
                   </dd>
                 </div>
                 <div className="flex justify-between gap-3">
@@ -444,7 +429,7 @@ export default function KidneyRestorationMastery() {
                 <div className="flex justify-between gap-3">
                   <dt className="text-gray-500">Timeline</dt>
                   <dd className="text-right font-semibold text-gray-700">
-                    3–5 yrs to dialysis
+                    Years of continued decline
                   </dd>
                 </div>
                 <div className="flex justify-between gap-3 border-t border-gray-200 pt-3">
@@ -458,14 +443,14 @@ export default function KidneyRestorationMastery() {
           <Reveal delay={100}>
             <div className="h-full rounded-2xl bg-navy p-7 text-white shadow-premium ring-2 ring-teal">
               <p className="text-xs font-bold uppercase tracking-widest text-mint">
-                Mastery Tier
+                Our Program
               </p>
-              <h3 className="mt-2 text-lg font-extrabold text-white">$9,000 / Year</h3>
+              <h3 className="mt-2 text-lg font-extrabold text-white">$2,000–$3,000</h3>
               <dl className="mt-5 space-y-3 text-sm">
                 <div className="flex justify-between gap-3">
                   <dt className="text-gray-300">Cost</dt>
                   <dd className="text-right font-semibold text-white">
-                    $9,000/yr ($750/mo financed)
+                    $2,000 in full, or $3,000 over 3 months
                   </dd>
                 </div>
                 <div className="flex justify-between gap-3">
@@ -482,7 +467,7 @@ export default function KidneyRestorationMastery() {
                 </div>
                 <div className="flex justify-between gap-3">
                   <dt className="text-gray-300">Timeline</dt>
-                  <dd className="text-right font-semibold text-white">6–9 mo to improvement</dd>
+                  <dd className="text-right font-semibold text-white">Movement within 3 months</dd>
                 </div>
                 <div className="flex justify-between gap-3 border-t border-white/20 pt-3">
                   <dt className="font-bold text-gray-300">ROI</dt>
@@ -499,11 +484,11 @@ export default function KidneyRestorationMastery() {
               </div>
               <h3 className="mt-4 text-lg font-extrabold text-navy">The Math For You</h3>
               <p className="mt-3 text-sm leading-relaxed text-gray-700">
-                Dialysis costs $100k–150k annually, plus lost productivity, plus lost
-                freedom. Our program costs $9k. If we help you avoid dialysis, it paid for
-                itself in less than a month. If we help you exit dialysis? It&rsquo;s the
-                best investment you&rsquo;ll ever make. This isn&rsquo;t a cost. This is
-                getting your life and business back.
+                Letting a chronic condition progress costs you in specialists, lost
+                productivity, and lost freedom, often far more than you&rsquo;d expect. Our
+                program costs $2,000&ndash;$3,000. If it helps you avoid years of managing a
+                worsening condition, it pays for itself many times over. This isn&rsquo;t a
+                cost. This is getting your life and business back.
               </p>
             </div>
           </Reveal>
@@ -515,7 +500,7 @@ export default function KidneyRestorationMastery() {
         <Reveal>
           <SectionHeading
             eyebrow="The Roadmap"
-            title="What 6–12 Months Actually Looks Like"
+            title="What The 3-Month Program Actually Looks Like"
             subtitle="Real timeline. Measurable milestones. Transparent progress."
           />
         </Reveal>
@@ -562,7 +547,7 @@ export default function KidneyRestorationMastery() {
       <TrackedSection id="financing" className="bg-white px-5 py-16 sm:px-10 sm:py-20">
         <Reveal>
           <SectionHeading
-            title="Financing Makes Premium Accessible"
+            title="Two Ways To Pay, Zero Hidden Fees"
             subtitle="Premium results shouldn’t require upfront capital. Flexible payment options are available."
           />
         </Reveal>
@@ -571,24 +556,20 @@ export default function KidneyRestorationMastery() {
           <div className="mx-auto mt-10 max-w-2xl rounded-2xl bg-cloud p-7 sm:p-9 ring-1 ring-gray-100">
             <p className="flex items-center gap-2 text-sm font-bold text-navy">
               <BarChart3 className="h-4 w-4 text-teal" />
-              Mastery Tier ($9,000) Payment Options
+              Your Payment Options
             </p>
             <ul className="mt-4 space-y-2.5 text-sm text-gray-600">
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-teal" />
-                Full payment: $9,000 one-time
+                Pay in full: $2,000 one-time
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-teal" />
-                Monthly plan: $750/month × 12 (Affirm, 0% APR)
+                Payment plan: $1,000 to start, then $1,000/month for 2 months ($3,000 total)
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-teal" />
-                Semi-annual: $4,500 × 2 (Affirm, 0% APR)
-              </li>
-              <li className="flex items-start gap-2.5">
-                <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-teal" />
-                WHOP flexible payment plan available
+                Message us on WhatsApp if you want to walk through the numbers first
               </li>
             </ul>
             <p className="mt-5 text-sm text-gray-500">
@@ -665,7 +646,7 @@ export default function KidneyRestorationMastery() {
 
           <p className="mt-8 max-w-4xl text-[11px] leading-relaxed text-gray-500">
             These statements have not been evaluated by the FDA. This program is
-            educational and not medical advice. Consult with your nephrologist before
+            educational and not medical advice. Consult with your doctor before
             starting. Medical partnership is for coordination and oversight only. Work
             with your medical team.
           </p>

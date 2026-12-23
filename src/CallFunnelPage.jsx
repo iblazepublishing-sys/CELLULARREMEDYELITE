@@ -89,7 +89,7 @@ export default function CallFunnelPage() {
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-[11px] leading-relaxed text-gray-400">
             These statements have not been evaluated by the FDA. This program is
-            educational and not medical advice. Consult with your nephrologist before
+            educational and not medical advice. Consult with your doctor before
             starting.
           </p>
           <p className="mt-3 text-[11px] text-gray-500">

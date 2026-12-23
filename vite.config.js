@@ -5,13 +5,10 @@ import { fileURLToPath, URL } from 'node:url'
 // Base path is relative so the built assets resolve correctly whether the
 // site is served from a root domain or a GitHub Pages project path.
 //
-// Multi-page build: the main landing page (index.html), the call-funnel/VSL
-// page (apply/index.html), and the post-application confirmation page
-// (confirmation/index.html) are all built from this one project, so they
-// share the same Tailwind config, fonts, logo, and components (Reveal,
-// VslEmbed, etc.). confirmation/ renders the same page as index.html —
-// it exists as its own addressable URL for things like a Typeform
-// post-submit redirect, same pattern as apply/.
+// Multi-page build: the main landing page (index.html) and the
+// call-funnel/VSL page (apply/index.html) are built from this one project,
+// so they share the same Tailwind config, fonts, logo, and components
+// (Reveal, VslEmbed, etc.).
 export default defineConfig({
   plugins: [react()],
   base: './',
@@ -20,7 +17,6 @@ export default defineConfig({
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         apply: fileURLToPath(new URL('./apply/index.html', import.meta.url)),
-        confirmation: fileURLToPath(new URL('./confirmation/index.html', import.meta.url)),
       },
     },
   },
