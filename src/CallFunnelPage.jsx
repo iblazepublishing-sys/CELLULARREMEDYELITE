@@ -1,10 +1,10 @@
 import { useRef } from 'react'
-import { ArrowRight, Sparkles } from 'lucide-react'
+import { Sparkles } from 'lucide-react'
 import Reveal from './components/Reveal.jsx'
 import VslEmbed from './components/VslEmbed.jsx'
 import VslChapters from './components/VslChapters.jsx'
+import ApplyQuiz from './components/ApplyQuiz.jsx'
 import logo from './assets/logo.png'
-import { trackCtaClick } from './lib/analytics.js'
 import {
   heroEyebrow,
   heroHeadlineLine1,
@@ -13,16 +13,14 @@ import {
   vslSrc,
   vslPoster,
   vslChapters,
-  ctaLinks,
 } from './data/content.js'
 
 /**
  * The short "call funnel" / VSL registration page. Deliberately minimal:
  * logo, the same headline and subheadline as the main landing page, the
- * VSL with its chapter list, and a single Apply Now button that sends
- * people to the Typeform application. Nothing else. Anything a visitor
- * needs beyond that point (booking a call, next steps) is handled by
- * Typeform's own post-submit flow, not this page.
+ * VSL with its chapter list, and a 3-question quiz (ailment, budget, goal)
+ * that routes people straight to WhatsApp if they can afford the program,
+ * or to the single product that matches their ailment if they can't.
  */
 export default function CallFunnelPage() {
   const videoRef = useRef(null)
@@ -73,18 +71,8 @@ export default function CallFunnelPage() {
         </Reveal>
 
         <Reveal delay={200}>
-          <div className="mt-10 flex flex-col items-center gap-3 text-center">
-            <a
-              href={ctaLinks.typeform}
-              onClick={() => trackCtaClick('call-funnel', 'apply_now')}
-              className="group inline-flex items-center gap-2 rounded-lg bg-teal px-10 py-4 text-base font-bold text-white shadow-premium transition-colors duration-200 hover:bg-teal-dark"
-            >
-              Apply Now
-              <ArrowRight className="h-5 w-5 transition-transform duration-200 group-hover:translate-x-1" />
-            </a>
-            <p className="text-sm text-gray-300">
-              Takes 2 minutes. We review every application personally.
-            </p>
+          <div className="mt-10">
+            <ApplyQuiz />
           </div>
         </Reveal>
       </main>

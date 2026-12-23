@@ -181,16 +181,37 @@ export const pricingTiers = [
 // Where the site's CTAs actually send someone. Replace every placeholder
 // below with your real links before launch, nothing here is wired to a
 // real destination yet.
-//   - whatsapp: your WhatsApp contact/click-to-chat link. Typeform's own
-//     branching logic (configured inside Typeform, not here) should send
-//     qualified applicants here directly after they finish the form.
-//   - typeform: the application form for the call-funnel page's "Apply Now"
-//     button. The budget question, goal question, and all branching
-//     (who goes to WhatsApp vs. who gets routed to a lower-cost product)
-//     are configured inside Typeform, not in this codebase.
+//   - whatsapp: your WhatsApp contact/click-to-chat link (no https://wa.me/
+//     query string needed, the apply quiz appends its own prefilled message)
+//   - youtube: fallback content for anyone without $1,000 to start who isn't
+//     routed to a specific product
 export const ctaLinks = {
   whatsapp: 'https://wa.me/YOUR-NUMBER',
-  typeform: 'https://form.typeform.com/to/sr0lkdHv',
+  youtube: 'https://www.youtube.com/@YOUR-CHANNEL',
+}
+
+// The apply page's 3-question quiz: which ailment, whether they have at
+// least $1,000 to start, and their goal. Anyone with the budget goes to
+// WhatsApp; everyone else is routed to the single product that matches
+// their ailment instead of the full program. Replace every `YOUR-STORE.com`
+// placeholder below with the real product page before launch.
+export const ailmentOptions = [
+  { id: 'kidney', label: 'Kidney Health', product: 'Kidney Remedy' },
+  { id: 'neurological', label: 'Neurological', product: 'Iron Power' },
+  { id: 'blood', label: 'Blood Disorder', product: 'Iron Power' },
+  { id: 'bones', label: 'Bones / Minerals', product: 'Mineral General' },
+  { id: 'gut', label: 'Gut Health', product: 'Chelation' },
+  { id: 'lymphatic', label: 'Lymphatic', product: 'Lymphatic' },
+  { id: 'cancer', label: 'Cancer / Organ Failure', product: 'Cellular Therapy Cleanse' },
+]
+
+export const productLinks = {
+  'Kidney Remedy': 'https://YOUR-STORE.com/products/kidney-remedy',
+  'Iron Power': 'https://YOUR-STORE.com/products/iron-power',
+  'Mineral General': 'https://YOUR-STORE.com/products/mineral-general',
+  Chelation: 'https://YOUR-STORE.com/products/chelation',
+  Lymphatic: 'https://YOUR-STORE.com/products/lymphatic',
+  'Cellular Therapy Cleanse': 'https://YOUR-STORE.com/products/cellular-therapy-cleanse',
 }
 
 export const caseStudies = [

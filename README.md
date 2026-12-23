@@ -14,9 +14,9 @@ program, built with React + Tailwind CSS.
 ```
 src/
   CellularRemedyElite.jsx   # the main landing page, assembles all sections
-  CallFunnelPage.jsx         # the shorter /apply/ VSL + Apply Now page
-  data/content.js            # all copy + the ctaLinks config (see below)
-  components/                # PricingCard, CaseStudyCard, LabResultCard,
+  CallFunnelPage.jsx         # the shorter /apply/ VSL + 3-question quiz page
+  data/content.js            # all copy + the ctaLinks/ailmentOptions config (see below)
+  components/                # PricingCard, CaseStudyCard, LabResultCard, ApplyQuiz,
                               # FAQItem, VslEmbed, VslChapters,
                               # StickyHeader, Reveal (scroll-in animation wrapper)
   hooks/useReveal.js          # IntersectionObserver hooks (reveal + scroll-depth tracking)
@@ -43,22 +43,29 @@ or any static host.
 
 1. **`ctaLinks` in `src/data/content.js`**: replace the placeholders with
    real URLs:
-   - `whatsapp`: your WhatsApp contact/click-to-chat link
-   - `typeform`: the application form linked from the `/apply/` page's
-     Apply Now button
-2. **Typeform branching**: the budget gate ("do you have $1,000 to
-   start?"), the goal/condition question, and all post-submit routing
-   (straight to WhatsApp for qualified applicants; to a lower-cost product,
-   YouTube, or a book for everyone else) are configured inside Typeform
-   itself, not in this codebase.
-3. **Lab result images**: `labResults` in `src/data/content.js` points at
+   - `whatsapp`: your WhatsApp contact/click-to-chat link (no query string —
+     `ApplyQuiz` appends its own prefilled message)
+   - `youtube`: your channel, shown as a fallback to anyone without $1,000
+     who isn't routed to a specific product
+2. **`productLinks` in `src/data/content.js`**: replace every
+   `YOUR-STORE.com` placeholder with the real product page for Kidney
+   Remedy, Iron Power, Mineral General, Chelation, Lymphatic, and Cellular
+   Therapy Cleanse.
+3. **The apply quiz** (`src/components/ApplyQuiz.jsx`, used on `/apply/`):
+   asks which ailment, whether they have at least $1,000 to start, and
+   their goal, entirely on-site (no Typeform). Anyone with the budget gets
+   a WhatsApp link prefilled with their ailment and goal; everyone else is
+   routed to the single product matching their ailment (from
+   `ailmentOptions`/`productLinks`), with the YouTube channel offered as a
+   fallback.
+4. **Lab result images**: `labResults` in `src/data/content.js` points at
    real patient lab photos; confirm you have consent on file before
    publishing.
-4. **GA4**: add your GA4 `gtag.js` snippet to `index.html`; the tracking
+5. **GA4**: add your GA4 `gtag.js` snippet to `index.html`; the tracking
    calls in `src/lib/analytics.js` are safe no-ops until then.
-5. **Footer contact info**: swap the placeholder email in the footer for
+6. **Footer contact info**: swap the placeholder email in the footer for
    your real support channel.
-6. **Case studies**: results shown (Sue Lynn Gross Fisher, Stanley Shepherd,
+7. **Case studies**: results shown (Sue Lynn Gross Fisher, Stanley Shepherd,
    Frank Williams) are real testimonials from the kidney-specific version of
    this program; confirm you have consent on file before publishing them on
    a general-ailment site.

@@ -38,7 +38,7 @@
     (function () {
       var fired = false;
       document.addEventListener('click', function (e) {
-        var el = e.target.closest && e.target.closest('a[href*="typeform"], .apply-btn');
+        var el = e.target.closest && e.target.closest('.apply-btn');
         if (!el) return;
         if (!fired) { fired = true; fbq('track', 'Lead'); }
         var href = el.getAttribute('href');
