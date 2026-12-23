@@ -1,1 +1,0 @@
-import{g as e,j as t,i as o}from"./index-CHM5ASLp.js";import{K as r}from"./KidneyRestorationMastery-D6bUUXP0.js";e.createRoot(document.getElementById("root")).render(t.jsx(o.StrictMode,{children:t.jsx(r,{})}));
