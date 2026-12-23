@@ -103,15 +103,19 @@ export default function CellularRemedyElite() {
           className="pointer-events-none absolute -bottom-32 -left-16 h-96 w-96 rounded-full bg-mint/10 blur-3xl"
         />
 
-        <div className="relative mx-auto max-w-5xl text-center">
+        <div className="relative mx-auto max-w-6xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-mint ring-1 ring-white/20">
             <Sparkles className="h-3.5 w-3.5" />
             {heroEyebrow}
           </span>
 
-          <h1 className="mt-6 text-h1-mobile sm:text-h1-desktop text-white text-balance">
-            {heroHeadlineLine1}
-            <br className="hidden sm:block" /> {heroHeadlineLine2}
+          <h1 className="mt-6 text-balance">
+            <span className="block text-h1-mobile sm:text-h1-desktop text-white">
+              {heroHeadlineLine1}
+            </span>
+            <span className="mt-2 block text-h2-mobile sm:text-h2-desktop text-white">
+              {heroHeadlineLine2}
+            </span>
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-base sm:text-lg text-gray-200">
