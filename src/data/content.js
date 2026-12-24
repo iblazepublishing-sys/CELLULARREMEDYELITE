@@ -186,7 +186,7 @@ export const pricingTiers = [
 //   - youtube: fallback content for anyone without $1,000 to start who isn't
 //     routed to a specific product
 export const ctaLinks = {
-  whatsapp: 'https://wa.me/YOUR-NUMBER',
+  whatsapp: 'https://wa.me/13233165771',
   youtube: 'https://www.youtube.com/@YOUR-CHANNEL',
 }
 

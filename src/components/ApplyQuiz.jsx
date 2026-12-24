@@ -16,10 +16,17 @@ export default function ApplyQuiz() {
   const selected = ailmentOptions.find((option) => option.id === ailmentId)
 
   const whatsappHref = (() => {
-    const ailmentLabel = selected ? selected.label.toLowerCase() : 'a health issue'
-    const message = `Hi! My name is ${name.trim() || 'not specified'}. I'm dealing with ${ailmentLabel} and my goal is: ${
-      goal.trim() || 'not specified'
-    }. I have at least $1,000 to start.`
+    // This number is shared with Identity Rich, so the first line always
+    // names the program, then every quiz answer on its own line.
+    const message = [
+      'Hi Rich, I just applied to Cellular Remedy Elite.',
+      `Name: ${name.trim() || 'not specified'}`,
+      `Dealing with: ${selected ? selected.label : 'not specified'}`,
+      'Budget: I have at least $1,000 to start the 3-month program',
+      `My goal: ${goal.trim() || 'not specified'}`,
+      '',
+      "What's the next step?",
+    ].join('\n')
     return `${ctaLinks.whatsapp}?text=${encodeURIComponent(message)}`
   })()
 
@@ -129,7 +136,16 @@ export default function ApplyQuiz() {
             className="mt-4 w-full rounded-lg border border-white/15 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-gray-500 focus:border-teal focus:outline-none"
           />
 
-          {hasBudget ? (
+          {hasBudget && !goal.trim() ? (
+            <button
+              type="button"
+              disabled
+              className={`${BUTTON_CLASSES} mt-5 disabled:cursor-not-allowed disabled:opacity-40`}
+            >
+              Message Us On WhatsApp
+              <ArrowRight className="h-5 w-5" />
+            </button>
+          ) : hasBudget ? (
             <a
               href={whatsappHref}
               target="_blank"
