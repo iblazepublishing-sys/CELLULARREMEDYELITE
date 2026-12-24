@@ -187,7 +187,7 @@ export const pricingTiers = [
 //     routed to a specific product
 export const ctaLinks = {
   whatsapp: 'https://wa.me/13233165771',
-  youtube: 'https://www.youtube.com/@YOUR-CHANNEL',
+  youtube: 'https://www.youtube.com/@cosmiccellfoods',
 }
 
 // The apply page's 3-question quiz: which ailment, whether they have at
@@ -202,16 +202,15 @@ export const ailmentOptions = [
   { id: 'bones', label: 'Bones / Minerals', product: 'Mineral General' },
   { id: 'gut', label: 'Gut Health', product: 'Chelation' },
   { id: 'lymphatic', label: 'Lymphatic', product: 'Lymphatic' },
-  { id: 'cancer', label: 'Cancer / Organ Failure', product: 'Cellular Therapy Cleanse' },
+  { id: 'cancer', label: 'Cancer / Organ Failure', product: null },
 ]
 
 export const productLinks = {
-  'Kidney Remedy': 'https://YOUR-STORE.com/products/kidney-remedy',
-  'Iron Power': 'https://YOUR-STORE.com/products/iron-power',
-  'Mineral General': 'https://YOUR-STORE.com/products/mineral-general',
-  Chelation: 'https://YOUR-STORE.com/products/chelation',
-  Lymphatic: 'https://YOUR-STORE.com/products/lymphatic',
-  'Cellular Therapy Cleanse': 'https://YOUR-STORE.com/products/cellular-therapy-cleanse',
+  'Kidney Remedy': 'https://cwbotanicshealth.org/products/kidney-remedy-herbal-therapy-kidney-cleanse-best-for-dialysis',
+  'Iron Power': 'https://cwbotanicshealth.org/products/iron-power-herbal-tablets-one-of-the-body-most-important-minerals-seamoss-sarsaparilla-burdock-nettle-dandelion',
+  'Mineral General': 'https://cwbotanicshealth.org/products/mineral-general-herbal-tablets-104-minerals-of-the-body-seamoss-bladderwrack-burdock-dandelion-damiana',
+  Chelation: 'https://cwbotanicshealth.org/products/dr-sebi-chelation-1-cellular-detox-repair-mucus-heavy-metal-removal',
+  Lymphatic: 'https://cwbotanicshealth.org/products/lymphatic-herbal-tablets-one-of-the-bodys-most-important-systems',
 }
 
 export const caseStudies = [

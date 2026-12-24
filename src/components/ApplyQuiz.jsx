@@ -30,7 +30,7 @@ export default function ApplyQuiz() {
     return `${ctaLinks.whatsapp}?text=${encodeURIComponent(message)}`
   })()
 
-  const productHref = selected ? productLinks[selected.product] : ctaLinks.youtube
+  const productHref = (selected && productLinks[selected.product]) || ctaLinks.youtube
 
   return (
     <div className="mx-auto max-w-xl rounded-2xl bg-white/5 p-6 text-left ring-1 ring-white/10 sm:p-8">
@@ -167,11 +167,11 @@ export default function ApplyQuiz() {
                 rel="noopener"
                 onClick={() => {
                   trackCtaClick('call-funnel', 'apply_now')
-                  trackFormSubmit(selected ? selected.product : 'youtube')
+                  trackFormSubmit(selected?.product || 'youtube')
                 }}
                 className={`${BUTTON_CLASSES} mt-5`}
               >
-                See {selected ? selected.product : 'What Fits You'}
+                {selected?.product ? `See ${selected.product}` : 'Watch Free Content On YouTube'}
                 <ArrowRight className="h-5 w-5 transition-transform duration-200 group-hover:translate-x-1" />
               </a>
               <p className="mt-3 text-xs text-gray-400">
